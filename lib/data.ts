@@ -3,7 +3,7 @@
 export const siteConfig = {
   name: "Junluo Web Studio",
   shortName: "LBWS",
-  url: "https://localbusinesswebstudio.com",
+  url: "https://jun-luo-studio.com",
   description:
     "Modern, mobile-friendly website design and development for restaurants, salons, clinics and other local businesses.",
   email: "luojun1990820@gmail.com",
